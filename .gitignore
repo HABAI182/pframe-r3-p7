@@ -1,0 +1,12 @@
+﻿.lake/
+*.olean
+*.ilean
+*.trace
+*.log
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.tar.gz
+*.tar.bin
+workspace/logs/
