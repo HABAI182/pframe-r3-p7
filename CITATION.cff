@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Formal verification of the 7-frame energy bound on S^2 (icosahedron + dodecahedron)"
+message: "If you use this formalization or the accompanying paper, please cite it as below."
+type: software
+authors:
+  - family-names: "He"
+    given-names: "Bailian"
+    affiliation: "Zhejiang University"
+    email: "hebailian@zju.edu.cn"
+    orcid: "https://orcid.org/0009-0001-2804-6161"
+repository-code: "https://github.com/HABAI182/pframe-r3-p7"
+url: "https://github.com/HABAI182/pframe-r3-p7"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+doi: "10.5281/zenodo.25629019"
+keywords:
+  - "p-frame energy"
+  - "icosahedron"
+  - "dodecahedron"
+  - "Lean 4"
+  - "formal verification"
