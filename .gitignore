@@ -10,3 +10,8 @@ __pycache__/
 *.tar.gz
 *.tar.bin
 workspace/logs/
+
+prompts/
+scripts/quota_claude.py
+workspace/
+
